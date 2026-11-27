@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portofolio freelance web developer: pembuatan website responsif untuk bisnis kecil dan personal brand.">
+  <title>Nama Kamu | Freelance Web Developer</title>
+</head>
+<body>
+
+  <!-- HEADER: bagian paling atas halaman, berisi nama dan navigasi -->
+  <header>
+    <h1>MUHAMMAD HAIKAL</h1>
+    <p>Freelance Web Developer</p>
+
+    <nav>
+      <ul>
+        <!-- href="#id" melompat ke elemen yang punya id yang sama -->
+        <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#layanan">Layanan</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- MAIN: isi utama halaman, hanya boleh ada satu per halaman -->
+  <main>
+
+    <!-- SECTION TENTANG -->
+    <section id="tentang">
+      <h2>Tentang Saya</h2>
+      <img src="haikal.jpg" alt="Foto Profil Haikal" width="200">
+      <p>
+        Halo, saya Nama Haikal, web developer dari Aceh. Saya membantu bisnis kecil
+        dan pemilik brand pribadi membuat website yang cepat, rapi, dan nyaman dibuka
+        di HP maupun komputer. Saat ini saya sedang membangun portofolio dan terbuka
+        untuk proyek freelance.
+      </p>
+    </section>
+
+    <!-- SECTION LAYANAN -->
+    <section id="layanan">
+      <h2>Layanan</h2>
+      <ul>
+        <li>
+          <h3>Landing Page</h3>
+          <p>Satu halaman yang fokus mengubah pengunjung menjadi pelanggan.</p>
+        </li>
+        <li>
+          <h3>Website Company Profile</h3>
+          <p>Website beberapa halaman untuk memperkenalkan bisnis Anda.</p>
+        </li>
+        <li>
+          <h3>Perbaikan dan Perubahan Website</h3>
+          <p>Memperbaiki bug, merapikan tampilan, dan membuat website lama responsif.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- SECTION KONTAK -->
+    <section id="kontak">
+      <h2>Kontak</h2>
+      <p>Punya proyek? Isi form di bawah dan saya akan membalas lewat email.</p>
+
+      <form action="#" method="post">
+        <p>
+          <label for="nama">Nama</label><br>
+          <input type="text" id="nama" name="nama" required>
+        </p>
+
+        <p>
+          <label for="email">Email</label><br>
+          <input type="email" id="email" name="email" required>
+        </p>
+
+        <p>
+          <label for="pesan">Pesan</label><br>
+          <textarea id="pesan" name="pesan" rows="5" required></textarea>
+        </p>
+
+        <button type="submit">Kirim pesan</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- FOOTER: bagian paling bawah halaman -->
+  <footer>
+    <p>&copy; 2026 Muha. Semua hak dilindungi.</p>
+  </footer>
+
+</body>
+</html>
